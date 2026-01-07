@@ -1,4 +1,4 @@
-.App {
+/*.App {
   text-align: center;
 }
 
@@ -35,4 +35,29 @@
   to {
     transform: rotate(360deg);
   }
+}
+*/
+
+body {
+  background-color: #19548e;
+}
+
+.card-title {
+  font-weight: 700;
+}
+
+footer small {
+  letter-spacing: .5px;
+}
+
+.navbar-brand {
+  letter-spacing: .5px;
+}
+
+.btn-primary {
+  border-radius: 999px;
+}
+
+.promo-section {
+  text-align: center;
 }
